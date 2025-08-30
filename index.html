@@ -1,0 +1,911 @@
+<!DOCTYPE html><html lang="en"><head><script type="text/javascript" crossorigin="anonymous" async="" src="js/array.js"></script><script src="js/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pleatz_n_trendz - Premium Sarees & Custom Services</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#8B5CF6',secondary:'#F59E0B'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/remixicon.min.css">
+<script src="js/echarts.min.js"></script>
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+@keyframes fade-in {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+0% { transform: translateY(0px); }
+50% { transform: translateY(-10px); }
+100% { transform: translateY(0px); }
+}
+.animate-fade-in {
+animation: fade-in 0.8s ease-out forwards;
+}
+.animate-fade-in-delay {
+animation: fade-in 0.8s ease-out 0.2s forwards;
+opacity: 0;
+}
+.animate-fade-up {
+animation: fade-in 0.8s ease-out 0.4s forwards;
+opacity: 0;
+}
+.animate-fade-up-delay {
+animation: fade-in 0.8s ease-out 0.6s forwards;
+opacity: 0;
+}
+.animate-float {
+animation: float 3s ease-in-out infinite;
+}
+</style>
+</head>
+<body class="bg-white">
+<!-- Header -->
+<header class="bg-white shadow-sm border-b border-gray-100">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center">
+<h1 class="text-2xl font-['Pacifico'] text-primary">Pleatz_n_trendz</h1>
+</div>
+<nav class="hidden md:flex space-x-8">
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Our Services</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Pleating Styles</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Tassel Artistry</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">3D Gallery</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Shipping Guide</a>
+</nav>
+<div class="flex items-center space-x-4">
+<div class="relative">
+<input type="text" placeholder="Search sarees..." class="w-64 pl-10 pr-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+<div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+<i class="ri-search-line text-gray-400 text-sm"></i>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-heart-line text-gray-600 hover:text-primary cursor-pointer"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center relative">
+<i class="ri-shopping-cart-line text-gray-600 hover:text-primary cursor-pointer"></i>
+<span class="absolute -top-1 -right-1 bg-secondary text-white text-xs rounded-full w-4 h-4 flex items-center justify-center">2</span>
+</div>
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-user-line text-gray-600 hover:text-primary cursor-pointer"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-screen overflow-hidden" style="background-image: url('https://readdy.ai/api/search-image?query=elegant%20luxury%20saree%20boutique%20showroom%20with%20soft%20warm%20lighting%2C%20premium%20silk%20sarees%20displayed%20on%20mannequins%2C%20modern%20minimalist%20interior%20design%20with%20marble%20flooring%20and%20gold%20accents%2C%20professional%20fashion%20retail%20environment%20with%20high-end%20finishes&width=1920&height=1080&seq=hero005&orientation=landscape'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-screen flex items-center">
+<div class="w-full">
+<div class="max-w-2xl">
+<h1 class="text-7xl font-bold text-gray-900 leading-tight mb-6 animate-fade-in">
+Expert Saree
+<span class="text-primary block mt-2">Pleating & Tassel Art</span>
+</h1>
+<p class="text-xl text-gray-600 mb-8 leading-relaxed animate-fade-in-delay">
+Transform your sarees with our professional pleating and custom tassel crafting services. Send us your saree and experience the perfect blend of traditional artistry and modern precision, delivered right to your doorstep.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 mb-12">
+<button class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-purple-700 transition-colors whitespace-nowrap animate-fade-up">
+Book Pleating Service
+</button>
+<button class="border-2 border-primary text-primary px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary hover:text-white transition-colors whitespace-nowrap animate-fade-up-delay">
+Custom Tassel Work
+</button>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="bg-white/80 backdrop-blur-sm p-6 rounded-xl shadow-sm">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-4">
+<i class="ri-palette-line text-primary text-xl"></i>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-2">Custom Tassels</h3>
+<p class="text-gray-600 text-sm">Design your perfect tassel with our 3D customization tool</p>
+</div>
+<div class="bg-white/80 backdrop-blur-sm p-6 rounded-xl shadow-sm">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg mb-4">
+<i class="ri-scissors-line text-secondary text-xl"></i>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-2">Expert Pleating</h3>
+<p class="text-gray-600 text-sm">Professional pleating services with multiple style options</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Services Showcase -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Premium Services</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">Experience the perfect blend of traditional craftsmanship and modern technology with our comprehensive saree services</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-xl transition-shadow">
+<div class="h-64 bg-gradient-to-br from-purple-100 to-pink-100 relative overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=luxury%20silk%20saree%20collection%20display%20with%20elegant%20draping%20and%20rich%20colors%20showcasing%20premium%20indian%20traditional%20wear%20in%20sophisticated%20retail%20environment%20with%20soft%20professional%20lighting&width=400&height=300&seq=service001&orientation=landscape" alt="Saree Collection" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Premium Saree Collection</h3>
+<p class="text-gray-600 mb-6">Explore our curated selection of authentic silk, cotton, and designer sarees from renowned weavers across India.</p>
+<div class="flex gap-3">
+<button class="bg-primary text-white px-6 py-3 !rounded-button font-semibold hover:bg-purple-700 transition-colors whitespace-nowrap">
+Browse Collection
+</button>
+<button class="border border-gray-300 text-gray-700 px-6 py-3 !rounded-button font-semibold hover:bg-gray-50 transition-colors whitespace-nowrap">
+3D Preview
+</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-xl transition-shadow">
+<div class="h-64 bg-gradient-to-br from-yellow-100 to-orange-100 relative overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=beautiful%20handcrafted%20saree%20tassels%20in%20various%20colors%20and%20designs%20with%20intricate%20beadwork%20and%20silk%20threads%20arranged%20artistically%20on%20elegant%20background%20showcasing%20traditional%20indian%20craftsmanship&width=400&height=300&seq=service002&orientation=landscape" alt="Custom Tassels" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Custom Tassels Design</h3>
+<p class="text-gray-600 mb-6">Create personalized tassels with our interactive 3D designer. Choose colors, materials, and patterns to match your style.</p>
+<div class="flex gap-3">
+<button class="bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-yellow-600 transition-colors whitespace-nowrap">
+Design Now
+</button>
+<button class="border border-gray-300 text-gray-700 px-6 py-3 !rounded-button font-semibold hover:bg-gray-50 transition-colors whitespace-nowrap">
+View Gallery
+</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-xl transition-shadow">
+<div class="h-64 bg-gradient-to-br from-green-100 to-blue-100 relative overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=professional%20saree%20pleating%20service%20demonstration%20showing%20different%20pleating%20styles%20and%20techniques%20with%20skilled%20hands%20working%20on%20elegant%20silk%20saree%20in%20clean%20modern%20tailoring%20environment&width=400&height=300&seq=service003&orientation=landscape" alt="Pleating Services" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Expert Pleating Services</h3>
+<p class="text-gray-600 mb-6">Professional pleating with multiple style options. Book appointments and see real-time 3D previews of different pleating patterns.</p>
+<div class="flex gap-3">
+<button class="bg-primary text-white px-6 py-3 !rounded-button font-semibold hover:bg-purple-700 transition-colors whitespace-nowrap">
+Book Service
+</button>
+<button class="border border-gray-300 text-gray-700 px-6 py-3 !rounded-button font-semibold hover:bg-gray-50 transition-colors whitespace-nowrap">
+View Styles
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Gallery -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center mb-12">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Sarees</h2>
+<p class="text-xl text-gray-600">Handpicked collection of premium sarees</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="text-sm text-gray-600">Sort by:</span>
+<button class="flex items-center gap-2 px-4 py-2 border border-gray-300 rounded-lg text-sm hover:bg-gray-50">
+<span>Price</span>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-arrow-down-s-line text-gray-400"></i>
+</div>
+</button>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 border border-gray-300 rounded-lg text-sm hover:bg-gray-50">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-filter-line text-gray-400"></i>
+</div>
+<span>Filters</span>
+</button>
+</div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img src="https://readdy.ai/api/search-image?query=elegant%20red%20silk%20saree%20with%20gold%20border%20and%20intricate%20embroidery%20work%20displayed%20on%20mannequin%20in%20professional%20product%20photography%20with%20clean%20white%20background%20showcasing%20traditional%20indian%20craftsmanship&width=300&height=400&seq=product001&orientation=portrait" alt="Red Silk Saree" class="w-full h-80 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<i class="ri-heart-line text-gray-600 hover:text-red-500"></i>
+</div>
+<div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-full bg-white/90 backdrop-blur-sm text-gray-900 py-2 !rounded-button font-semibold hover:bg-white transition-colors whitespace-nowrap">
+Quick View 3D
+</button>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-gray-900 mb-1">Royal Red Silk Saree</h3>
+<p class="text-sm text-gray-600 mb-2">Traditional Kanjivaram silk</p>
+<div class="flex items-center justify-between">
+<span class="text-lg font-bold text-gray-900">$299</span>
+<div class="flex items-center gap-1">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-xs"></i>
+</div>
+<span class="text-sm text-gray-600">4.8</span>
+</div>
+</div>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img src="https://readdy.ai/api/search-image?query=beautiful%20blue%20silk%20saree%20with%20silver%20zari%20work%20and%20traditional%20motifs%20elegantly%20draped%20on%20model%20in%20studio%20lighting%20with%20sophisticated%20background%20highlighting%20the%20fabric%20texture%20and%20craftsmanship&width=300&height=400&seq=product002&orientation=portrait" alt="Blue Silk Saree" class="w-full h-80 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<i class="ri-heart-line text-gray-600 hover:text-red-500"></i>
+</div>
+<div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-full bg-white/90 backdrop-blur-sm text-gray-900 py-2 !rounded-button font-semibold hover:bg-white transition-colors whitespace-nowrap">
+Quick View 3D
+</button>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-gray-900 mb-1">Ocean Blue Designer Saree</h3>
+<p class="text-sm text-gray-600 mb-2">Pure silk with silver zari</p>
+<div class="flex items-center justify-between">
+<span class="text-lg font-bold text-gray-900">$349</span>
+<div class="flex items-center gap-1">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-xs"></i>
+</div>
+<span class="text-sm text-gray-600">4.9</span>
+</div>
+</div>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img src="https://readdy.ai/api/search-image?query=elegant%20green%20cotton%20saree%20with%20handwoven%20patterns%20and%20natural%20texture%20displayed%20beautifully%20with%20soft%20lighting%20showcasing%20the%20organic%20fabric%20and%20traditional%20weaving%20techniques%20in%20modern%20presentation&width=300&height=400&seq=product003&orientation=portrait" alt="Green Cotton Saree" class="w-full h-80 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<i class="ri-heart-line text-gray-600 hover:text-red-500"></i>
+</div>
+<div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-full bg-white/90 backdrop-blur-sm text-gray-900 py-2 !rounded-button font-semibold hover:bg-white transition-colors whitespace-nowrap">
+Quick View 3D
+</button>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-gray-900 mb-1">Emerald Cotton Handloom</h3>
+<p class="text-sm text-gray-600 mb-2">Organic cotton with block print</p>
+<div class="flex items-center justify-between">
+<span class="text-lg font-bold text-gray-900">$189</span>
+<div class="flex items-center gap-1">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-xs"></i>
+</div>
+<span class="text-sm text-gray-600">4.7</span>
+</div>
+</div>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img src="https://readdy.ai/api/search-image?query=luxurious%20golden%20yellow%20silk%20saree%20with%20intricate%20embroidery%20and%20beadwork%20displayed%20on%20elegant%20mannequin%20with%20professional%20studio%20lighting%20highlighting%20the%20rich%20fabric%20and%20detailed%20craftsmanship&width=300&height=400&seq=product004&orientation=portrait" alt="Golden Silk Saree" class="w-full h-80 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<i class="ri-heart-line text-gray-600 hover:text-red-500"></i>
+</div>
+<div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-full bg-white/90 backdrop-blur-sm text-gray-900 py-2 !rounded-button font-semibold hover:bg-white transition-colors whitespace-nowrap">
+Quick View 3D
+</button>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-gray-900 mb-1">Golden Bridal Collection</h3>
+<p class="text-sm text-gray-600 mb-2">Heavy embroidered silk</p>
+<div class="flex items-center justify-between">
+<span class="text-lg font-bold text-gray-900">$599</span>
+<div class="flex items-center gap-1">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-xs"></i>
+</div>
+<span class="text-sm text-gray-600">5.0</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<button class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-purple-700 transition-colors whitespace-nowrap">
+View All Sarees
+</button>
+</div>
+</div>
+</section>
+<!-- Customization Interface -->
+<section class="py-20 bg-gradient-to-br from-purple-50 to-pink-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">3D Customization Studio</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">Design your perfect saree accessories with our interactive 3D tools. See your customizations in real-time before placing your order.</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="bg-white rounded-2xl shadow-xl p-8">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Custom Tassel Designer</h3>
+<div class="space-y-6">
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-3">Tassel Style</label>
+<div class="grid grid-cols-3 gap-3">
+<button class="p-3 border-2 border-primary bg-primary/5 rounded-lg text-center hover:bg-primary/10 transition-colors">
+<div class="w-8 h-8 flex items-center justify-center mx-auto mb-2">
+<i class="ri-drop-line text-primary"></i>
+</div>
+<span class="text-xs font-medium">Classic</span>
+</button>
+<button class="p-3 border-2 border-gray-200 rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-colors">
+<div class="w-8 h-8 flex items-center justify-center mx-auto mb-2">
+<i class="ri-flower-line text-gray-400"></i>
+</div>
+<span class="text-xs font-medium">Floral</span>
+</button>
+<button class="p-3 border-2 border-gray-200 rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-colors">
+<div class="w-8 h-8 flex items-center justify-center mx-auto mb-2">
+<i class="ri-star-line text-gray-400"></i>
+</div>
+<span class="text-xs font-medium">Beaded</span>
+</button>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-3">Color Selection</label>
+<div class="flex gap-3">
+<button class="w-10 h-10 rounded-full bg-red-500 border-4 border-red-200 hover:scale-110 transition-transform"></button>
+<button class="w-10 h-10 rounded-full bg-blue-500 border-2 border-gray-200 hover:scale-110 transition-transform"></button>
+<button class="w-10 h-10 rounded-full bg-green-500 border-2 border-gray-200 hover:scale-110 transition-transform"></button>
+<button class="w-10 h-10 rounded-full bg-yellow-500 border-2 border-gray-200 hover:scale-110 transition-transform"></button>
+<button class="w-10 h-10 rounded-full bg-purple-500 border-2 border-gray-200 hover:scale-110 transition-transform"></button>
+<button class="w-10 h-10 rounded-full bg-pink-500 border-2 border-gray-200 hover:scale-110 transition-transform"></button>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-3">Length: <span class="font-normal text-primary">12 inches</span></label>
+<div class="relative">
+<input type="range" min="8" max="20" value="12" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer slider">
+<div class="flex justify-between text-xs text-gray-500 mt-1">
+<span>8"</span>
+<span>20"</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-3">Material</label>
+<div class="space-y-2">
+<label class="flex items-center">
+<input type="radio" name="material" value="silk" class="sr-only">
+<div class="w-5 h-5 border-2 border-primary rounded-full flex items-center justify-center mr-3">
+<div class="w-2.5 h-2.5 bg-primary rounded-full"></div>
+</div>
+<span class="text-sm">Premium Silk Thread</span>
+</label>
+<label class="flex items-center">
+<input type="radio" name="material" value="cotton" class="sr-only">
+<div class="w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center mr-3">
+<div class="w-2.5 h-2.5 bg-gray-300 rounded-full opacity-0"></div>
+</div>
+<span class="text-sm">Cotton Thread</span>
+</label>
+<label class="flex items-center">
+<input type="radio" name="material" value="gold" class="sr-only">
+<div class="w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center mr-3">
+<div class="w-2.5 h-2.5 bg-gray-300 rounded-full opacity-0"></div>
+</div>
+<span class="text-sm">Gold Zari Thread</span>
+</label>
+</div>
+</div>
+<div class="pt-4">
+<div class="flex items-center justify-between mb-4">
+<span class="text-lg font-bold text-gray-900">Total: $45</span>
+<span class="text-sm text-gray-600">Delivery: 3-5 days</span>
+</div>
+<button class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-purple-700 transition-colors whitespace-nowrap">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-xl p-8">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Pleating Style Selector</h3>
+<div class="space-y-6">
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-3">Pleating Pattern</label>
+<div class="grid grid-cols-2 gap-4">
+<button class="p-4 border-2 border-primary bg-primary/5 rounded-lg text-left hover:bg-primary/10 transition-colors">
+<div class="w-8 h-8 flex items-center justify-center mb-2">
+<i class="ri-layout-column-line text-primary"></i>
+</div>
+<h4 class="font-semibold text-sm">Traditional</h4>
+<p class="text-xs text-gray-600">Classic box pleats</p>
+</button>
+<button class="p-4 border-2 border-gray-200 rounded-lg text-left hover:border-primary hover:bg-primary/5 transition-colors">
+<div class="w-8 h-8 flex items-center justify-center mb-2">
+<i class="ri-layout-grid-line text-gray-400"></i>
+</div>
+<h4 class="font-semibold text-sm">Modern</h4>
+<p class="text-xs text-gray-600">Knife edge pleats</p>
+</button>
+<button class="p-4 border-2 border-gray-200 rounded-lg text-left hover:border-primary hover:bg-primary/5 transition-colors">
+<div class="w-8 h-8 flex items-center justify-center mb-2">
+<i class="ri-layout-masonry-line text-gray-400"></i>
+</div>
+<h4 class="font-semibold text-sm">Designer</h4>
+<p class="text-xs text-gray-600">Accordion style</p>
+</button>
+<button class="p-4 border-2 border-gray-200 rounded-lg text-left hover:border-primary hover:bg-primary/5 transition-colors">
+<div class="w-8 h-8 flex items-center justify-center mb-2">
+<i class="ri-layout-row-line text-gray-400"></i>
+</div>
+<h4 class="font-semibold text-sm">Bridal</h4>
+<p class="text-xs text-gray-600">Heavy pleating</p>
+</button>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-3">Pleat Width</label>
+<div class="flex gap-3">
+<button class="px-4 py-2 border-2 border-primary bg-primary text-white rounded-lg text-sm font-medium">Narrow</button>
+<button class="px-4 py-2 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-primary hover:text-primary">Medium</button>
+<button class="px-4 py-2 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-primary hover:text-primary">Wide</button>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-3">Additional Services</label>
+<div class="space-y-2">
+<label class="flex items-center">
+<input type="checkbox" class="sr-only">
+<div class="w-5 h-5 border-2 border-primary rounded flex items-center justify-center mr-3">
+<div class="w-3 h-3 bg-primary rounded-sm"></div>
+</div>
+<span class="text-sm">Fall and Pico (+$25)</span>
+</label>
+<label class="flex items-center">
+<input type="checkbox" class="sr-only">
+<div class="w-5 h-5 border-2 border-gray-300 rounded flex items-center justify-center mr-3">
+<div class="w-3 h-3 bg-gray-300 rounded-sm opacity-0"></div>
+</div>
+<span class="text-sm">Blouse Stitching (+$75)</span>
+</label>
+<label class="flex items-center">
+<input type="checkbox" class="sr-only">
+<div class="w-5 h-5 border-2 border-gray-300 rounded flex items-center justify-center mr-3">
+<div class="w-3 h-3 bg-gray-300 rounded-sm opacity-0"></div>
+</div>
+<span class="text-sm">Express Service (+$30)</span>
+</label>
+</div>
+</div>
+<div class="pt-4">
+<div class="flex items-center justify-between mb-4">
+<span class="text-lg font-bold text-gray-900">Service Fee: $85</span>
+<span class="text-sm text-gray-600">Time: 2-3 days</span>
+</div>
+<button class="w-full bg-secondary text-white py-3 !rounded-button font-semibold hover:bg-yellow-600 transition-colors whitespace-nowrap">
+Book Appointment
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking System -->
+<section class="py-20 bg-white">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Book Your Service</h2>
+<p class="text-xl text-gray-600">Schedule an appointment for professional pleating and customization services</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8">
+<div class="grid md:grid-cols-2 gap-8">
+<div>
+<h3 class="text-xl font-bold text-gray-900 mb-6">Service Selection</h3>
+<div class="space-y-4">
+<div class="bg-white p-4 rounded-lg border-2 border-primary">
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-semibold text-gray-900">Saree Pleating</h4>
+<p class="text-sm text-gray-600">Professional pleating service</p>
+</div>
+<span class="text-lg font-bold text-primary">$60</span>
+</div>
+</div>
+<div class="bg-white p-4 rounded-lg border-2 border-gray-200 hover:border-primary cursor-pointer transition-colors">
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-semibold text-gray-900">Custom Tassels</h4>
+<p class="text-sm text-gray-600">Handcrafted tassel design</p>
+</div>
+<span class="text-lg font-bold text-gray-700">$45</span>
+</div>
+</div>
+<div class="bg-white p-4 rounded-lg border-2 border-gray-200 hover:border-primary cursor-pointer transition-colors">
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-semibold text-gray-900">Complete Package</h4>
+<p class="text-sm text-gray-600">Pleating + Tassels + Fall & Pico</p>
+</div>
+<span class="text-lg font-bold text-gray-700">$120</span>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h4 class="font-semibold text-gray-900 mb-4">Special Requirements</h4>
+<textarea placeholder="Please describe any specific requirements or preferences..." class="w-full h-24 p-3 border border-gray-300 rounded-lg resize-none focus:ring-2 focus:ring-primary focus:border-transparent text-sm"></textarea>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-900 mb-6">Select Date & Time</h3>
+<div class="bg-white rounded-lg p-6 border border-gray-200 mb-6">
+<div class="grid grid-cols-7 gap-1 mb-4">
+<div class="text-center text-xs font-medium text-gray-500 py-2">Sun</div>
+<div class="text-center text-xs font-medium text-gray-500 py-2">Mon</div>
+<div class="text-center text-xs font-medium text-gray-500 py-2">Tue</div>
+<div class="text-center text-xs font-medium text-gray-500 py-2">Wed</div>
+<div class="text-center text-xs font-medium text-gray-500 py-2">Thu</div>
+<div class="text-center text-xs font-medium text-gray-500 py-2">Fri</div>
+<div class="text-center text-xs font-medium text-gray-500 py-2">Sat</div>
+<button class="text-center py-2 text-sm text-gray-400">28</button>
+<button class="text-center py-2 text-sm text-gray-400">29</button>
+<button class="text-center py-2 text-sm text-gray-400">30</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">1</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">2</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">3</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">4</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">5</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">6</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">7</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">8</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">9</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">10</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">11</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">12</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">13</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">14</button>
+<button class="text-center py-2 text-sm bg-primary text-white rounded">15</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">16</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">17</button>
+<button class="text-center py-2 text-sm text-gray-900 hover:bg-primary hover:text-white rounded">18</button>
+</div>
+</div>
+<div class="mb-6">
+<h4 class="font-semibold text-gray-900 mb-3">Available Time Slots</h4>
+<div class="grid grid-cols-3 gap-2">
+<button class="py-2 px-3 border-2 border-primary bg-primary text-white rounded-lg text-sm font-medium">10:00 AM</button>
+<button class="py-2 px-3 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-primary hover:text-primary">11:00 AM</button>
+<button class="py-2 px-3 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-primary hover:text-primary">2:00 PM</button>
+<button class="py-2 px-3 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-primary hover:text-primary">3:00 PM</button>
+<button class="py-2 px-3 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-primary hover:text-primary">4:00 PM</button>
+<button class="py-2 px-3 border border-gray-200 text-gray-400 rounded-lg text-sm font-medium cursor-not-allowed">5:00 PM</button>
+</div>
+</div>
+<div class="bg-primary/5 p-4 rounded-lg mb-6">
+<h4 class="font-semibold text-gray-900 mb-2">Booking Summary</h4>
+<div class="space-y-1 text-sm">
+<div class="flex justify-between">
+<span class="text-gray-600">Service:</span>
+<span class="font-medium">Saree Pleating</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Date:</span>
+<span class="font-medium">August 15, 2025</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Time:</span>
+<span class="font-medium">10:00 AM</span>
+</div>
+<div class="flex justify-between pt-2 border-t border-gray-200">
+<span class="font-semibold">Total:</span>
+<span class="font-bold text-primary">$60</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-purple-700 transition-colors whitespace-nowrap">
+Confirm Booking
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Reviews -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">What Our Customers Say</h2>
+<p class="text-xl text-gray-600">Trusted by thousands of saree enthusiasts worldwide</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white rounded-xl p-8 shadow-sm">
+<div class="flex items-center mb-4">
+<div class="flex gap-1">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-6">"The 3D customization tool is amazing! I could see exactly how my tassel would look before ordering. The quality exceeded my expectations and the pleating service was perfect."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full flex items-center justify-center text-white font-semibold mr-4">
+P
+</div>
+<div>
+<h4 class="font-semibold text-gray-900">Priya Sharma</h4>
+<p class="text-sm text-gray-600">Mumbai, India</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl p-8 shadow-sm">
+<div class="flex items-center mb-4">
+<div class="flex gap-1">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-6">"Excellent service! The booking system is so convenient and the pleating was done perfectly. The sarees are of premium quality and the delivery was on time."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-cyan-400 rounded-full flex items-center justify-center text-white font-semibold mr-4">
+A
+</div>
+<div>
+<h4 class="font-semibold text-gray-900">Ananya Patel</h4>
+<p class="text-sm text-gray-600">Bangalore, India</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl p-8 shadow-sm">
+<div class="flex items-center mb-4">
+<div class="flex gap-1">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-star-fill text-yellow-400 text-sm"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-6">"I love the custom tassel feature! The 3D preview helped me choose the perfect design. The craftsmanship is outstanding and the customer service is exceptional."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-gradient-to-br from-green-400 to-emerald-400 rounded-full flex items-center justify-center text-white font-semibold mr-4">
+M
+</div>
+<div>
+<h4 class="font-semibold text-gray-900">Meera Gupta</h4>
+<p class="text-sm text-gray-600">Delhi, India</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-2xl font-['Pacifico'] text-primary mb-4">Pleatz_n_trendz</h3>
+<p class="text-gray-400 mb-6">Premium sarees with custom pleating and tassel services. Experience traditional craftsmanship with modern technology.</p>
+<div class="flex space-x-4">
+<div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary cursor-pointer transition-colors">
+<i class="ri-facebook-fill text-sm"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary cursor-pointer transition-colors">
+<i class="ri-instagram-line text-sm"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary cursor-pointer transition-colors">
+<i class="ri-twitter-line text-sm"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary cursor-pointer transition-colors">
+<i class="ri-youtube-line text-sm"></i>
+</div>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+<ul class="space-y-2">
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Saree Collection</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Custom Tassels</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Pleating Services</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">3D Gallery</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Size Guide</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4">Customer Service</h4>
+<ul class="space-y-2">
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contact Us</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Track Order</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Return Policy</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Shipping Info</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4">Newsletter</h4>
+<p class="text-gray-400 mb-4">Subscribe to get updates on new collections and exclusive offers</p>
+<div class="flex gap-2">
+<input type="email" placeholder="Enter your email" class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+<button class="bg-primary text-white px-6 py-2 !rounded-button font-semibold hover:bg-purple-700 transition-colors whitespace-nowrap">
+Subscribe
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<p class="text-gray-400 text-sm">© 2025 Pleatz_n_trendz. All rights reserved.</p>
+<div class="flex items-center space-x-6 mt-4 md:mt-0">
+<div class="flex items-center space-x-4">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-visa-fill text-2xl text-gray-400"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-mastercard-fill text-2xl text-gray-400"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-paypal-fill text-2xl text-gray-400"></i>
+</div>
+</div>
+<div class="flex space-x-4 text-sm">
+<a href="#" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+<a href="#" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script id="mobile-menu">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuButton = document.querySelector('[data-mobile-menu-button]');
+const mobileMenu = document.querySelector('[data-mobile-menu]');
+if (mobileMenuButton && mobileMenu) {
+mobileMenuButton.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+}
+});
+</script>
+<script id="tassel-customizer">
+document.addEventListener('DOMContentLoaded', function() {
+const colorButtons = document.querySelectorAll('.bg-red-500, .bg-blue-500, .bg-green-500, .bg-yellow-500, .bg-purple-500, .bg-pink-500');
+const styleButtons = document.querySelectorAll('[class*="ri-drop-line"], [class*="ri-flower-line"], [class*="ri-star-line"]');
+const materialRadios = document.querySelectorAll('input[name="material"]');
+const lengthSlider = document.querySelector('input[type="range"]');
+const lengthDisplay = document.querySelector('label span');
+colorButtons.forEach(button => {
+button.addEventListener('click', function() {
+colorButtons.forEach(btn => btn.classList.remove('border-4'));
+colorButtons.forEach(btn => btn.classList.add('border-2'));
+this.classList.remove('border-2');
+this.classList.add('border-4');
+});
+});
+if (lengthSlider && lengthDisplay) {
+lengthSlider.addEventListener('input', function() {
+lengthDisplay.textContent = `${this.value} inches`;
+});
+}
+});
+</script>
+<script id="booking-calendar">
+document.addEventListener('DOMContentLoaded', function() {
+const dateButtons = document.querySelectorAll('[class*="text-center py-2"]');
+const timeSlots = document.querySelectorAll('[class*="py-2 px-3 border-2"]');
+dateButtons.forEach(button => {
+if (!button.classList.contains('text-gray-400')) {
+button.addEventListener('click', function() {
+dateButtons.forEach(btn => {
+btn.classList.remove('bg-primary', 'text-white');
+btn.classList.add('text-gray-900');
+});
+this.classList.add('bg-primary', 'text-white');
+this.classList.remove('text-gray-900');
+});
+}
+});
+timeSlots.forEach(slot => {
+if (!slot.classList.contains('cursor-not-allowed')) {
+slot.addEventListener('click', function() {
+timeSlots.forEach(s => {
+s.classList.remove('border-primary', 'bg-primary', 'text-white');
+s.classList.add('border-gray-200', 'text-gray-700');
+});
+this.classList.add('border-primary', 'bg-primary', 'text-white');
+this.classList.remove('border-gray-200', 'text-gray-700');
+});
+}
+});
+});
+</script>
+<script id="form-controls">
+document.addEventListener('DOMContentLoaded', function() {
+const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+const radioButtons = document.querySelectorAll('input[type="radio"]');
+checkboxes.forEach(checkbox => {
+const visualCheckbox = checkbox.nextElementSibling.querySelector('div');
+checkbox.addEventListener('change', function() {
+if (this.checked) {
+visualCheckbox.classList.remove('opacity-0');
+} else {
+visualCheckbox.classList.add('opacity-0');
+}
+});
+});
+radioButtons.forEach(radio => {
+radio.addEventListener('change', function() {
+const name = this.name;
+const allRadios = document.querySelectorAll(`input[name="${name}"]`);
+allRadios.forEach(r => {
+const visualRadio = r.nextElementSibling.querySelector('div');
+if (r === this) {
+visualRadio.classList.remove('opacity-0');
+} else {
+visualRadio.classList.add('opacity-0');
+}
+});
+});
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'L58CRdT1d4Y4cfqT3SNW8A';
+    window.host = 'readdy.ai';
+</script>
+<script src="js/share.js"></script>
+</body></html>
